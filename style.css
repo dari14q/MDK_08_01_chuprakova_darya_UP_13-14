@@ -1,0 +1,80 @@
+@font-face {
+    font-family: Montserrat-Regular;
+    src: url('fonts/Montserrat-Regular.ttf');
+}
+@font-face {
+    font-family: Montserrat-Bold;
+    src: url('fonts/Montserrat-Bold.ttf');
+}
+@font-face {
+    font-family: Montserrat-Italic;
+    src: url('fonts/Montserrat-Italic.ttf');
+}
+@font-face {
+    font-family: Montserrat-ExtraBold;
+    src: url('fonts/Montserrat-ExtraBold.ttf');
+}
+@font-face {
+    font-family: Montserrat-ExtraBoldItalic;
+    src: url('fonts/Montserrat-ExtraBoldItalic.ttf');
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background: #F4FFFA;
+}
+.container {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+header {
+    background: #3F7A2E;
+}
+.menu {
+    height: 95px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu img {
+    margin: 10px;
+    height: 90px;
+    width: auto;
+}
+.menu nav {
+    margin: 10px;
+}
+.menu a {
+    padding: 18px;
+    font-size: 20px;
+    text-decoration: none;
+    color: #F8FFFC;
+    font-family: Montserrat-Bold;
+}
+.banner{
+    margin: 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+.banner img {
+    width: 100%;
+}
+.banner .btn {
+    background: #B6E33B;
+    color: #0F2E22;
+    border-radius: 100px;
+    font-size: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: Montserrat-ExtraBold;
+    padding: 20px;
+    box-shadow: 0 0 20px 4px #B6E33B;
+    position: absolute;
+    margin-bottom: 40px;
+}
