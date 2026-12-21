@@ -18,6 +18,10 @@
     font-family: Montserrat-ExtraBoldItalic;
     src: url('fonts/Montserrat-ExtraBoldItalic.ttf');
 }
+@font-face {
+    font-family: Montserrat-Light;
+    src: url('fonts/Montserrat-Light.ttf');
+}
 * {
     margin: 0;
     padding: 0;
@@ -28,8 +32,8 @@ body {
 .container {
     max-width: 1920px;
     margin: 0 auto;
-    padding: 0 20px;
 }
+
 header {
     background: #3F7A2E;
 }
@@ -52,9 +56,10 @@ header {
     padding: 18px;
     font-size: 20px;
     text-decoration: none;
-    color: #F8FFFC;
+    color: #F4FFFA;
     font-family: Montserrat-Bold;
 }
+
 .banner{
     margin: 0;
     position: relative;
@@ -77,4 +82,98 @@ header {
     box-shadow: 0 0 20px 4px #B6E33B;
     position: absolute;
     margin-bottom: 40px;
+}
+
+.advantages {
+    background: linear-gradient(to right, #B6E33B, #F4FFFA);
+    height: 960px;
+    margin-top: 0;
+}
+.advantages h2 {
+    font-size: 50px;
+    color:#0F2E22;
+    font-family: Montserrat-ExtraBold;
+    padding-left: 170px;
+    padding-top: 90px;
+}
+.advant {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-left: 170px;
+    padding-top: 70px;
+}
+.advant img {
+    width: 170px;
+    height: auto;
+}
+.advant p {
+    max-width: 660px;
+    font-size: 35px;
+    font-family: Montserrat-Italic;
+}
+.advant span {
+    font-family: Montserrat-ExtraBoldItalic;
+}
+
+.connect {
+    display: flex;
+    flex-direction: column;
+    height: 1000px;
+}
+.connect h2 {
+    font-size: 50px;
+    color:#0F2E22;
+    font-family: Montserrat-ExtraBold;
+    padding-top: 90px;
+    text-align: center;
+}
+.connect img {
+    align-items: center;
+    height: auto;
+    width: 1200px;
+    margin: 0 auto;
+}
+
+footer {
+    background: #0F2E22;
+}
+.foot {
+    height: 140px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.foot img {
+    margin: 10px;
+    height: 90px;
+    width: auto;
+}
+.foot p {
+    color:#F4FFFA;
+    font-size: 20px;
+    font-family: Montserrat-Light;
+}
+.column {
+    display: flex;
+    flex-direction: column;
+}
+.comment input {
+    border-radius: 20px;
+    border: #FFFFFF;
+    background: #F4FFFA;
+    font-size: 20px;
+    font-family: Montserrat-Light;
+    color:#0F2E22;
+    padding: 6px;
+}
+.comment button {
+    background: #B6E33B;
+    color:#0F2E22;
+    border:#FFFFFF;
+    border-radius: 50px;
+    font-size: 20px;
+    font-family: Montserrat-Light;
+    padding: 6px;
 }
